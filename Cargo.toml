@@ -1,0 +1,20 @@
+[package]
+name = "log_analyzer_pro"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Para processamento paralelo de iteradores
+rayon = "1.10.0"
+
+# Para parsing de linha de comando
+clap = { version = "4.5.8", features = ["derive"] }
+
+# Para parsing robusto com expressões regulares
+regex = "1.10.5"
+
+# Para compilação "preguiçosa" da regex, uma otimização de performance
+lazy_static = "1.5.0"
+
+# Para lidar com datas e horas
+chrono = "0.4.38"
